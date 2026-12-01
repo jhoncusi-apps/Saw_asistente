@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Saw Asistente</string>
+    <string name="counter_value">Contador: %1$d</string>
+    <string name="add">Sumar</string>
+</resources>
